@@ -1,0 +1,23 @@
+{
+  "_captured_at": "2026-08-17T13:24:57Z",
+  "_captured_run_id": "r_2fa5f8771e80424b8ad5ed618a2b1f94",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Table plist_charls created.",
+    "NOTE: PROC PRINT completed: 7 observations printed, 71 variables",
+    "WARNING: Variable visit_id already exists on file WORK.PLIST_CHARLS.",
+    "NOTE: Wrote charlson (9 rows, 22 columns).",
+    "NOTE: Wrote charlson_10 (9 rows, 22 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": [
+      "Variable visit_id already exists on file WORK.PLIST_CHARLS."
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_charlson_comorbidity",
+  "source_file": "charlson comorbidity index.sas",
+  "source_blob_sha": "a7f9f900be0bd95260de35d10ea1484c9d114db4",
+  "source_commit": "cb5bc73331b7bd07bb5878fe2c8d62716aec63da",
+  "notes": "Computes the Charlson Comorbidity Index (17 conditions, ICD-9 and ICD-10 code lists) per visit_id from a diagnosis-code line list, then merges the two versions. The original proc import from a local H:\\ Stata path is replaced with a 9-row inline DATALINES mock of the problemlist dataset (visit_id, dx_icd9, dx_icd10) spanning several comorbidity categories (CHF, MI, cancer, renal disease, paraplegia, liver disease, dementia, HIV); the original proc export to a local H:\\ Stata path is replaced with a proc print of the final merged table. All comorbidity-flagging logic, the PROC SQL aggregations, and the ICD-9/ICD-10 merge are unmodified from the author's script."
+}

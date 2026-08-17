@@ -1,0 +1,91 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA problemlist
+
+NOTE: Processing inline DATALINES (9 lines)
+
+NOTE: Read 9 rows from DATALINES.
+NOTE: Wrote problemlist (9 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA charlson
+
+
+NOTE: Read 9 rows from problemlist.
+NOTE: Wrote charlson (9 rows, 22 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table charlson1 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA charlson1
+
+
+NOTE: Read 7 rows from charlson1.
+NOTE: Wrote charlson1 (7 rows, 36 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA plist_charlson
+
+
+NOTE: Read 7 rows from charlson1.
+NOTE: Wrote plist_charlson (7 rows, 36 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA charlson_10
+
+
+NOTE: Read 9 rows from problemlist.
+NOTE: Wrote charlson_10 (9 rows, 22 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table charlson_11 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA charlson_11
+
+
+NOTE: Read 7 rows from charlson_11.
+NOTE: Wrote charlson_11 (7 rows, 36 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA plist_charlson_10
+
+
+NOTE: Read 7 rows from charlson_11.
+NOTE: Wrote plist_charlson_10 (7 rows, 36 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA plist_charlson_b
+
+
+NOTE: Read 7 rows from plist_charlson_10.
+NOTE: Wrote plist_charlson_b (7 rows, 36 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA plist_charlson_b
+
+
+NOTE: Read 7 rows from plist_charlson_b.
+NOTE: Wrote plist_charlson_b (7 rows, 36 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+WARNING: Variable visit_id already exists on file WORK.PLIST_CHARLS.
+NOTE: Table plist_charls created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=plist_charls
+
+NOTE: PROC PRINT completed: 7 observations printed, 71 variables
+
